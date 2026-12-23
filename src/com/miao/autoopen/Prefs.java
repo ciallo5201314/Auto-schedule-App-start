@@ -34,6 +34,23 @@ public class Prefs {
         sp.edit().putString(KEY_TASKS, arr.toString()).apply();
     }
 
+    private static final String KEY_FIRED = "fired";
+
+    /** 任务 id -> 最近一次触发时间戳 */
+    public synchronized JSONObject getFired() {
+        String s = sp.getString(KEY_FIRED, null);
+        if (s == null) return new JSONObject();
+        try {
+            return new JSONObject(s);
+        } catch (Exception e) {
+            return new JSONObject();
+        }
+    }
+
+    public synchronized void saveFired(JSONObject fired) {
+        sp.edit().putString(KEY_FIRED, fired.toString()).apply();
+    }
+
     public static JSONObject newTask(long id, String pkg, String label,
                                      int hour, int minute, int sec, boolean enabled) {
         try {
