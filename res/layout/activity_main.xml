@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="自动定时打开"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingBottom="4dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:text="每天到点自动打开已添加的应用；锁屏时也会自动亮屏并呼起"
+            android:textSize="13sp"
+            android:textColor="#666666"
+            android:paddingBottom="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btn_add"
+            android:text="＋ 添加自动打开任务"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tv_empty"
+            android:text="还没有任务，点上方按钮添加一个吧～"
+            android:textSize="14sp"
+            android:textColor="#888888"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <LinearLayout
+            android:id="@+id/task_container"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btn_battery"
+            android:text="电池优化设置（推荐允许）"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/tv_perm_status"
+            android:text="权限状态：检查中…"
+            android:textSize="13sp"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btn_permission"
+            android:text="应用权限：悬浮窗/后台弹出界面"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btn_autostart"
+            android:text="自启动 / 后台耗电管理设置"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:text="📌 国产手机（vivo/小米/OPPO/华为等）大多会拦截后台自启动：请到手机设置→电池→后台耗电管理（或类似入口）→「自动定时打开」，开启「允许自启动、允许后台高耗电、允许被系统唤醒」；再在应用详情里开「后台弹出界面」「悬浮窗」。设置好后即使划掉/熄屏也能到点自动打开。锁屏有密码/图案时解锁一次即可（系统禁止应用自动输密码）。"
+            android:textSize="12sp"
+            android:textColor="#B00020"
+            android:paddingTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>
